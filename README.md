@@ -1,10 +1,10 @@
 # Testovanie zliav v e-shopoch
 
-JavaScriptový **bookmarklet** na overenie správnosti zliav v e-shopoch.
+JavaScriptový **kód** na overenie správnosti zliav v e-shopoch.
 
 ## Popis
 
-Súbor `kontrola_zliav.js` je bookmarklet, ktorý po kliknutí zistí, či uvedená
+Súbor `kontrola_zliav.js` je kód, ktorý po kliknutí zistí, či uvedená
 zľava (v % alebo €) zodpovedá realite medzi pôvodnou a zľavnenou cenou.
 
 ## Spustenie
