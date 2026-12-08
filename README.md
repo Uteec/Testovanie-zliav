@@ -5,7 +5,7 @@ JavaScriptový **kód** na overenie správnosti zliav v e-shopoch.
 ## Popis
 
 Súbor `kontrola_zliav.js` je kód, ktorý po kliknutí zistí, či uvedená
-zľava (v % alebo €) zodpovedá realite medzi pôvodnou a zľavnenou cenou.
+zľava (v %) zodpovedá realite medzi pôvodnou a zľavnenou cenou.
 
 ## Spustenie
 
@@ -13,10 +13,5 @@ zľava (v % alebo €) zodpovedá realite medzi pôvodnou a zľavnenou cenou.
 2. Do poľa **URL** vložte **celý obsah** súboru `kontrola_zliav.js` – vrátane prefixu `javascript:`.
 3. Uložte záložku (napr. `Kontrola zliav`).
 4. Otvorte stránku produktu v e-shope a kliknite na záložku.
-5. Zadajte zľavnenú cenu, pôvodnú cenu a uvedenú zľavu (napr. `7%` alebo `5 €`).
+5. Zadajte zľavnenú cenu, pôvodnú cenu a uvedenú zľavu (napr. `7%`).
 6. Skript zobrazí, či zľava **sedí** alebo **nesedí**.
-
-## Poznámka
-
-- Prefix `javascript:` patrí **len do záložky**.
-- V konzole (F12) ho **odstráňte**, inak vznikne `SyntaxError`.
